@@ -1,0 +1,7 @@
+.python/
+.venv/
+work/
+__pycache__/
+*.pyc
+uploads/
+artifacts/cache.pkl
