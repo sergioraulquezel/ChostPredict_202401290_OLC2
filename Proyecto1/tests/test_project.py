@@ -135,7 +135,55 @@ class ProjectTests(unittest.TestCase):
                     found = True
         self.assertTrue(found)
 
-    
+    def test_no_leakage_and_partition_exclusivity(self):
+        data = joblib.load(ROOT / "artifacts/cache.pkl")
+        df = data["df"]
+        a, b, c = split(df)
+        ids = [set(df.iloc[ix].partida_id) for ix in (a, b, c)]
+        self.assertFalse(ids[0] & ids[1] or ids[0] & ids[2] or ids[1] & ids[2])
+        self.assertFalse(df.duplicated(["partida_id", "turno"]).any())
+        banned = [
+            "partida_id",
+            "pierde_vida",
+            "resultado_final",
+            "puntuacion_final",
+            "semilla_simulacion",
+            "codigo_sesion",
+            "ruido_aleatorio",
+            "eventos_historicos",
+        ]
+        f = features(df.head(30), self.maze)
+        self.assertFalse(set(banned) & set(f.columns))
+        altered = df.head(30).copy()
+        altered["pierde_vida"] = 1 - altered.pierde_vida
+        altered["eventos_historicos"] = 99999
+        pd.testing.assert_frame_equal(f, features(altered, self.maze))
+
+    def test_endpoints_and_exports(self):
+        for url in [
+            "/",
+            "/static/app.js",
+            "/static/style.css",
+            "/api/status",
+            "/api/data",
+            "/api/maps",
+            "/api/evaluation",
+            "/api/export/comparacion.csv",
+            "/api/report.pdf",
+        ]:
+            with self.client.get(url) as r:
+                self.assertEqual(r.status_code, 200, url)
+        r = self.client.get("/api/report.pdf")
+        self.assertTrue(r.data.startswith(b"%PDF"))
+
+    def test_upload_structure_failure(self):
+        r = self.client.post(
+            "/api/upload",
+            data={"files": (io.BytesIO(b"a,b\n1,2"), "games.csv")},
+            content_type="multipart/form-data",
+        )
+        self.assertEqual(r.status_code, 400)
+        self.assertIn("Faltan", r.json["error"])
 
 
 if __name__ == "__main__":
