@@ -1,0 +1,320 @@
+[
+  {
+    "etapa": "basico",
+    "modelo": "logistica",
+    "configuracion": 1,
+    "parametros": {
+      "C": 0.1,
+      "class_weight": null
+    },
+    "cv_auc": 0.8927369739269785,
+    "cv_std": 0.0023977128155845562,
+    "folds": [
+      0.8919363851788062,
+      0.8902837032744264,
+      0.8959908333277028
+    ],
+    "segundos_cv": 2.61
+  },
+  {
+    "etapa": "basico",
+    "modelo": "arbol",
+    "configuracion": 1,
+    "parametros": {
+      "max_depth": 6,
+      "min_samples_leaf": 25,
+      "max_leaf_nodes": 40
+    },
+    "cv_auc": 0.8605023599088502,
+    "cv_std": 0.003970884173551142,
+    "folds": [
+      0.8549503975393565,
+      0.8625478158952404,
+      0.8640088662919534
+    ],
+    "segundos_cv": 2.969
+  },
+  {
+    "etapa": "basico",
+    "modelo": "bosque",
+    "configuracion": 1,
+    "parametros": {
+      "n_estimators": 40,
+      "max_depth": 8,
+      "max_leaf_nodes": 64
+    },
+    "cv_auc": 0.8811269409022903,
+    "cv_std": 0.00448080837495665,
+    "folds": [
+      0.8749987808642572,
+      0.8827943439898674,
+      0.8855876978527458
+    ],
+    "segundos_cv": 6.502
+  },
+  {
+    "etapa": "limpieza",
+    "modelo": "logistica",
+    "configuracion": 1,
+    "parametros": {
+      "C": 0.1,
+      "class_weight": null
+    },
+    "cv_auc": 0.8926645664508236,
+    "cv_std": 0.002404109265337529,
+    "folds": [
+      0.8918592843760783,
+      0.8902065689887362,
+      0.8959278459876563
+    ],
+    "segundos_cv": 2.694
+  },
+  {
+    "etapa": "limpieza",
+    "modelo": "arbol",
+    "configuracion": 1,
+    "parametros": {
+      "max_depth": 6,
+      "min_samples_leaf": 25,
+      "max_leaf_nodes": 40
+    },
+    "cv_auc": 0.8605503051044634,
+    "cv_std": 0.003913162936591469,
+    "folds": [
+      0.8550820162621683,
+      0.8625478158952404,
+      0.8640210831559815
+    ],
+    "segundos_cv": 2.754
+  },
+  {
+    "etapa": "limpieza",
+    "modelo": "bosque",
+    "configuracion": 1,
+    "parametros": {
+      "n_estimators": 40,
+      "max_depth": 8,
+      "max_leaf_nodes": 64
+    },
+    "cv_auc": 0.8813004830683093,
+    "cv_std": 0.004086561818086242,
+    "folds": [
+      0.8756046248697746,
+      0.8833011337150003,
+      0.8849956906201528
+    ],
+    "segundos_cv": 4.779
+  },
+  {
+    "etapa": "seleccion",
+    "modelo": "logistica",
+    "configuracion": 1,
+    "parametros": {
+      "C": 0.1,
+      "class_weight": null
+    },
+    "cv_auc": 0.8872983898666021,
+    "cv_std": 0.003538530044236092,
+    "folds": [
+      0.8841741228456695,
+      0.8854751121764347,
+      0.8922459345777023
+    ],
+    "segundos_cv": 2.836
+  },
+  {
+    "etapa": "seleccion",
+    "modelo": "arbol",
+    "configuracion": 1,
+    "parametros": {
+      "max_depth": 6,
+      "min_samples_leaf": 25,
+      "max_leaf_nodes": 40
+    },
+    "cv_auc": 0.859895700679695,
+    "cv_std": 0.003984394096424291,
+    "folds": [
+      0.8542811040008684,
+      0.8631157005747309,
+      0.8622902974634857
+    ],
+    "segundos_cv": 2.605
+  },
+  {
+    "etapa": "seleccion",
+    "modelo": "bosque",
+    "configuracion": 1,
+    "parametros": {
+      "n_estimators": 40,
+      "max_depth": 8,
+      "max_leaf_nodes": 64
+    },
+    "cv_auc": 0.8801357938482371,
+    "cv_std": 0.005450160546516832,
+    "folds": [
+      0.8724385827303598,
+      0.8836364328436508,
+      0.884332365970701
+    ],
+    "segundos_cv": 4.265
+  },
+  {
+    "etapa": "ingenieria",
+    "modelo": "logistica",
+    "configuracion": 1,
+    "parametros": {
+      "C": 0.1,
+      "class_weight": null
+    },
+    "cv_auc": 0.8923664635062561,
+    "cv_std": 0.002061301165064391,
+    "folds": [
+      0.8920627395013413,
+      0.8900074974508266,
+      0.8950291535666006
+    ],
+    "segundos_cv": 3.434
+  },
+  {
+    "etapa": "ingenieria",
+    "modelo": "logistica",
+    "configuracion": 2,
+    "parametros": {
+      "C": 1.0,
+      "class_weight": "balanced"
+    },
+    "cv_auc": 0.8925557081946992,
+    "cv_std": 0.0022491877121653308,
+    "folds": [
+      0.892175627766877,
+      0.8900108037660036,
+      0.895480693051217
+    ],
+    "segundos_cv": 5.451
+  },
+  {
+    "etapa": "ingenieria",
+    "modelo": "logistica",
+    "configuracion": 3,
+    "parametros": {
+      "C": 10.0,
+      "class_weight": "balanced"
+    },
+    "cv_auc": 0.8927064355482669,
+    "cv_std": 0.0023378435672927484,
+    "folds": [
+      0.8923650677337873,
+      0.890029160567263,
+      0.8957250783437504
+    ],
+    "segundos_cv": 6.231
+  },
+  {
+    "etapa": "ingenieria",
+    "modelo": "arbol",
+    "configuracion": 1,
+    "parametros": {
+      "max_depth": 6,
+      "min_samples_leaf": 25,
+      "max_leaf_nodes": 40
+    },
+    "cv_auc": 0.8624537048035851,
+    "cv_std": 0.003343757591210827,
+    "folds": [
+      0.8577273948329929,
+      0.8646843162504493,
+      0.8649494033273133
+    ],
+    "segundos_cv": 4.182
+  },
+  {
+    "etapa": "ingenieria",
+    "modelo": "arbol",
+    "configuracion": 2,
+    "parametros": {
+      "max_depth": 10,
+      "min_samples_leaf": 50,
+      "max_leaf_nodes": 100
+    },
+    "cv_auc": 0.8726339008081702,
+    "cv_std": 0.003770461806034284,
+    "folds": [
+      0.8673248149003308,
+      0.8757183024173842,
+      0.8748585851067952
+    ],
+    "segundos_cv": 3.899
+  },
+  {
+    "etapa": "ingenieria",
+    "modelo": "arbol",
+    "configuracion": 3,
+    "parametros": {
+      "max_depth": 14,
+      "min_samples_leaf": 100,
+      "max_leaf_nodes": 150
+    },
+    "cv_auc": 0.8756551264114639,
+    "cv_std": 0.002379233008765607,
+    "folds": [
+      0.8723667528648296,
+      0.8779166252034123,
+      0.8766820011661497
+    ],
+    "segundos_cv": 5.443
+  },
+  {
+    "etapa": "ingenieria",
+    "modelo": "bosque",
+    "configuracion": 1,
+    "parametros": {
+      "n_estimators": 40,
+      "max_depth": 8,
+      "max_leaf_nodes": 64
+    },
+    "cv_auc": 0.8806487603153,
+    "cv_std": 0.004559390776265166,
+    "folds": [
+      0.8744942613112503,
+      0.8820605750744122,
+      0.8853914445602377
+    ],
+    "segundos_cv": 6.922
+  },
+  {
+    "etapa": "ingenieria",
+    "modelo": "bosque",
+    "configuracion": 2,
+    "parametros": {
+      "n_estimators": 65,
+      "max_depth": 12,
+      "max_leaf_nodes": 128
+    },
+    "cv_auc": 0.8893618631062359,
+    "cv_std": 0.0036213849742967015,
+    "folds": [
+      0.8843792993600956,
+      0.8908273830260103,
+      0.8928789069326019
+    ],
+    "segundos_cv": 8.181
+  },
+  {
+    "etapa": "ingenieria",
+    "modelo": "bosque",
+    "configuracion": 3,
+    "parametros": {
+      "n_estimators": 90,
+      "max_depth": 16,
+      "max_leaf_nodes": 192
+    },
+    "cv_auc": 0.8927607678452395,
+    "cv_std": 0.0032221561686083464,
+    "folds": [
+      0.8882690418304278,
+      0.8943420004152975,
+      0.8956712612899931
+    ],
+    "segundos_cv": 12.122
+  }
+]

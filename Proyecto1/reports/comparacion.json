@@ -1,0 +1,358 @@
+[
+  {
+    "etapa": "basico",
+    "modelo": "logistica",
+    "distancia": "registrada",
+    "umbral": 0.37,
+    "segundos_ajuste": 0.9341219000052661,
+    "cv_auc": 0.8927369739269785,
+    "accuracy": 0.81365616072683,
+    "precision": 0.671190781049936,
+    "recall": 0.7879152262137382,
+    "f1": 0.7248841872363964,
+    "roc_auc": 0.8925085455796629,
+    "confusion": [
+      [
+        12132,
+        2568
+      ],
+      [
+        1411,
+        5242
+      ]
+    ],
+    "n": 21353,
+    "positivos": 6653,
+    "parametros": {
+      "C": 0.1,
+      "class_weight": null
+    }
+  },
+  {
+    "etapa": "basico",
+    "modelo": "arbol",
+    "distancia": "registrada",
+    "umbral": 0.31,
+    "segundos_ajuste": 1.335844699991867,
+    "cv_auc": 0.8605023599088502,
+    "accuracy": 0.7725378167002295,
+    "precision": 0.6016066983480426,
+    "recall": 0.7991883360889824,
+    "f1": 0.6864631076108708,
+    "roc_auc": 0.860387968805439,
+    "confusion": [
+      [
+        11179,
+        3521
+      ],
+      [
+        1336,
+        5317
+      ]
+    ],
+    "n": 21353,
+    "positivos": 6653,
+    "parametros": {
+      "max_depth": 6,
+      "min_samples_leaf": 25,
+      "max_leaf_nodes": 40
+    }
+  },
+  {
+    "etapa": "basico",
+    "modelo": "bosque",
+    "distancia": "registrada",
+    "umbral": 0.33999999999999997,
+    "segundos_ajuste": 2.858879099992919,
+    "cv_auc": 0.8811269409022903,
+    "accuracy": 0.791223715637147,
+    "precision": 0.6261929400942854,
+    "recall": 0.8185780850744026,
+    "f1": 0.7095765472312704,
+    "roc_auc": 0.8809072578377511,
+    "confusion": [
+      [
+        11449,
+        3251
+      ],
+      [
+        1207,
+        5446
+      ]
+    ],
+    "n": 21353,
+    "positivos": 6653,
+    "parametros": {
+      "n_estimators": 40,
+      "max_depth": 8,
+      "max_leaf_nodes": 64
+    }
+  },
+  {
+    "etapa": "limpieza",
+    "modelo": "logistica",
+    "distancia": "registrada",
+    "umbral": 0.37,
+    "segundos_ajuste": 1.042559200010146,
+    "cv_auc": 0.8926645664508236,
+    "accuracy": 0.81365616072683,
+    "precision": 0.6711031481955465,
+    "recall": 0.788215842477078,
+    "f1": 0.724960254372019,
+    "roc_auc": 0.892395906506297,
+    "confusion": [
+      [
+        12130,
+        2570
+      ],
+      [
+        1409,
+        5244
+      ]
+    ],
+    "n": 21353,
+    "positivos": 6653,
+    "parametros": {
+      "C": 0.1,
+      "class_weight": null
+    }
+  },
+  {
+    "etapa": "limpieza",
+    "modelo": "arbol",
+    "distancia": "registrada",
+    "umbral": 0.31,
+    "segundos_ajuste": 1.1932721000048332,
+    "cv_auc": 0.8605503051044634,
+    "accuracy": 0.7725378167002295,
+    "precision": 0.6016066983480426,
+    "recall": 0.7991883360889824,
+    "f1": 0.6864631076108708,
+    "roc_auc": 0.8607259473757938,
+    "confusion": [
+      [
+        11179,
+        3521
+      ],
+      [
+        1336,
+        5317
+      ]
+    ],
+    "n": 21353,
+    "positivos": 6653,
+    "parametros": {
+      "max_depth": 6,
+      "min_samples_leaf": 25,
+      "max_leaf_nodes": 40
+    }
+  },
+  {
+    "etapa": "limpieza",
+    "modelo": "bosque",
+    "distancia": "registrada",
+    "umbral": 0.33999999999999997,
+    "segundos_ajuste": 2.324164899997413,
+    "cv_auc": 0.8813004830683093,
+    "accuracy": 0.7906149018873226,
+    "precision": 0.6252583237657865,
+    "recall": 0.8185780850744026,
+    "f1": 0.7089761114365684,
+    "roc_auc": 0.8809151720210103,
+    "confusion": [
+      [
+        11436,
+        3264
+      ],
+      [
+        1207,
+        5446
+      ]
+    ],
+    "n": 21353,
+    "positivos": 6653,
+    "parametros": {
+      "n_estimators": 40,
+      "max_depth": 8,
+      "max_leaf_nodes": 64
+    }
+  },
+  {
+    "etapa": "seleccion",
+    "modelo": "logistica",
+    "distancia": "registrada",
+    "umbral": 0.4,
+    "segundos_ajuste": 1.0876958999870112,
+    "cv_auc": 0.8872983898666021,
+    "accuracy": 0.8154826019763031,
+    "precision": 0.682398816727175,
+    "recall": 0.7628137682248609,
+    "f1": 0.7203690560681334,
+    "roc_auc": 0.8881293335010241,
+    "confusion": [
+      [
+        12338,
+        2362
+      ],
+      [
+        1578,
+        5075
+      ]
+    ],
+    "n": 21353,
+    "positivos": 6653,
+    "parametros": {
+      "C": 0.1,
+      "class_weight": null
+    }
+  },
+  {
+    "etapa": "seleccion",
+    "modelo": "arbol",
+    "distancia": "registrada",
+    "umbral": 0.31,
+    "segundos_ajuste": 1.0801025999971898,
+    "cv_auc": 0.859895700679695,
+    "accuracy": 0.7728656394885964,
+    "precision": 0.6020604551115136,
+    "recall": 0.7993386442206524,
+    "f1": 0.6868138964225752,
+    "roc_auc": 0.8608650437478463,
+    "confusion": [
+      [
+        11185,
+        3515
+      ],
+      [
+        1335,
+        5318
+      ]
+    ],
+    "n": 21353,
+    "positivos": 6653,
+    "parametros": {
+      "max_depth": 6,
+      "min_samples_leaf": 25,
+      "max_leaf_nodes": 40
+    }
+  },
+  {
+    "etapa": "seleccion",
+    "modelo": "bosque",
+    "distancia": "registrada",
+    "umbral": 0.33999999999999997,
+    "segundos_ajuste": 1.9622302000061609,
+    "cv_auc": 0.8801357938482371,
+    "accuracy": 0.789490938041493,
+    "precision": 0.6237101582205916,
+    "recall": 0.817676236284383,
+    "f1": 0.7076422764227642,
+    "roc_auc": 0.8810758994714676,
+    "confusion": [
+      [
+        11418,
+        3282
+      ],
+      [
+        1213,
+        5440
+      ]
+    ],
+    "n": 21353,
+    "positivos": 6653,
+    "parametros": {
+      "n_estimators": 40,
+      "max_depth": 8,
+      "max_leaf_nodes": 64
+    }
+  },
+  {
+    "etapa": "ingenieria",
+    "modelo": "logistica",
+    "distancia": "bfs",
+    "umbral": 0.54,
+    "segundos_ajuste": 2.8999565999984043,
+    "cv_auc": 0.8927064355482669,
+    "accuracy": 0.8099096145740645,
+    "precision": 0.6622061030515257,
+    "recall": 0.7958815571922441,
+    "f1": 0.7229162400163833,
+    "roc_auc": 0.8924625124362086,
+    "confusion": [
+      [
+        11999,
+        2701
+      ],
+      [
+        1358,
+        5295
+      ]
+    ],
+    "n": 21353,
+    "positivos": 6653,
+    "parametros": {
+      "C": 10.0,
+      "class_weight": "balanced"
+    }
+  },
+  {
+    "etapa": "ingenieria",
+    "modelo": "arbol",
+    "distancia": "bfs",
+    "umbral": 0.36,
+    "segundos_ajuste": 1.9890395000111312,
+    "cv_auc": 0.8756551264114639,
+    "accuracy": 0.7945019435208167,
+    "precision": 0.6390423572744015,
+    "recall": 0.782353825341951,
+    "f1": 0.7034734423570753,
+    "roc_auc": 0.8731699627092682,
+    "confusion": [
+      [
+        11760,
+        2940
+      ],
+      [
+        1448,
+        5205
+      ]
+    ],
+    "n": 21353,
+    "positivos": 6653,
+    "parametros": {
+      "max_depth": 14,
+      "min_samples_leaf": 100,
+      "max_leaf_nodes": 150
+    }
+  },
+  {
+    "etapa": "ingenieria",
+    "modelo": "bosque",
+    "distancia": "bfs",
+    "umbral": 0.36,
+    "segundos_ajuste": 5.74926840000262,
+    "cv_auc": 0.8927607678452395,
+    "accuracy": 0.8035873179412729,
+    "precision": 0.6468059701492538,
+    "recall": 0.8142191492559747,
+    "f1": 0.7209209475645462,
+    "roc_auc": 0.8912344592128149,
+    "confusion": [
+      [
+        11742,
+        2958
+      ],
+      [
+        1236,
+        5417
+      ]
+    ],
+    "n": 21353,
+    "positivos": 6653,
+    "parametros": {
+      "n_estimators": 90,
+      "max_depth": 16,
+      "max_leaf_nodes": 192
+    }
+  }
+]

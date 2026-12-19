@@ -1,0 +1,8 @@
+Validación final: 13 de diciembre de 2026.
+10 pruebas unittest: OK.
+JavaScript: node --check, OK.
+Navegador: cinco vistas verificadas; sin errores JavaScript.
+Editor: 195 celdas, colocación de personajes y predicción con modelo persistido verificadas.
+Diseño móvil: 390 px sin desbordamiento horizontal de página.
+Modelo: regresión logística / ingeniería BFS / umbral 0.54.
+PDF: cuatro páginas renderizadas y verificadas.

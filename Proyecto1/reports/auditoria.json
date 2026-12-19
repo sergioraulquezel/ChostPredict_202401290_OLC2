@@ -1,0 +1,799 @@
+{
+  "games": {
+    "filas_antes": 1575,
+    "filas_despues": 1530,
+    "duplicados_clave": 45,
+    "claves_invalidas": 0,
+    "nulos_antes": 40,
+    "tipos": {
+      "partida_id": "str",
+      "mapa_id": "str",
+      "estrategia": "str",
+      "prob_mov_fantasma": "str",
+      "agresividad": "str",
+      "vidas_iniciales": "str",
+      "turnos_finales": "str",
+      "puntuacion_final": "str",
+      "vidas_finales": "str",
+      "resultado_final": "str",
+      "semilla_simulacion": "str"
+    }
+  },
+  "pacman_states": {
+    "filas_antes": 142381,
+    "filas_despues": 138234,
+    "duplicados_clave": 4147,
+    "claves_invalidas": 0,
+    "nulos_antes": 13085,
+    "tipos": {
+      "partida_id": "str",
+      "turno": "str",
+      "mapa_id": "str",
+      "pacman_x": "str",
+      "pacman_y": "str",
+      "direccion": "str",
+      "vidas": "str",
+      "puntuacion": "str",
+      "comida_restante": "str",
+      "pildoras_restantes": "str",
+      "tiempo_poder": "str",
+      "dist_comida": "str",
+      "dist_pildora": "str",
+      "movimientos_validos": "str",
+      "dist_min_registrada": "str",
+      "fantasmas_cercanos": "str",
+      "poder_activo": "str",
+      "pierde_vida": "str"
+    }
+  },
+  "ghost_states": {
+    "filas_antes": 569524,
+    "filas_despues": 552936,
+    "duplicados_clave": 16588,
+    "claves_invalidas": 0,
+    "nulos_antes": 6846,
+    "tipos": {
+      "partida_id": "str",
+      "turno": "str",
+      "fantasma": "str",
+      "ghost_x": "str",
+      "ghost_y": "str",
+      "direccion_fantasma": "str",
+      "estado_fantasma": "str"
+    }
+  },
+  "game_events": {
+    "filas_antes": 40393,
+    "filas_despues": 39217,
+    "duplicados_clave": 1176,
+    "claves_invalidas": 0,
+    "nulos_antes": 0,
+    "tipos": {
+      "partida_id": "str",
+      "turno_evento": "str",
+      "evento_id": "str",
+      "evento": "str",
+      "actor": "str",
+      "valor": "str"
+    }
+  },
+  "game_metadata": {
+    "filas_antes": 1575,
+    "filas_despues": 1530,
+    "duplicados_clave": 45,
+    "claves_invalidas": 0,
+    "nulos_antes": 62,
+    "tipos": {
+      "partida_id": "str",
+      "tema_visual": "str",
+      "volumen": "str",
+      "resolucion": "str",
+      "control": "str",
+      "codigo_sesion": "str",
+      "ruido_aleatorio": "str",
+      "idioma": "str"
+    }
+  },
+  "referencias": {
+    "estados_sin_partida": 0,
+    "fantasmas_sin_partida": 0,
+    "eventos_sin_partida": 0,
+    "metadata_sin_partida": 0
+  },
+  "mapas_discrepantes": 0,
+  "estados_fantasmas_incompletos": 6508,
+  "fantasmas_sin_estado": 0,
+  "coordenadas_invalidas_pacman": 2886,
+  "coordenadas_invalidas_Blinky": 2919,
+  "coordenadas_invalidas_Pinky": 2836,
+  "coordenadas_invalidas_Inky": 2947,
+  "coordenadas_invalidas_Clyde": 2848,
+  "descartados_sin_mapa": 0,
+  "estados_conservados": 138234,
+  "variables": [
+    {
+      "fuente": "games",
+      "variable": "partida_id",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 1575
+    },
+    {
+      "fuente": "games",
+      "variable": "mapa_id",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 0
+    },
+    {
+      "fuente": "games",
+      "variable": "estrategia",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 63
+    },
+    {
+      "fuente": "games",
+      "variable": "prob_mov_fantasma",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 31,
+      "valores_normalizados": 31
+    },
+    {
+      "fuente": "games",
+      "variable": "agresividad",
+      "tipo_original": "str",
+      "nulos_antes": 40,
+      "nulos_despues": 40,
+      "valores_normalizados": 0
+    },
+    {
+      "fuente": "games",
+      "variable": "vidas_iniciales",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 1575
+    },
+    {
+      "fuente": "games",
+      "variable": "turnos_finales",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 1575
+    },
+    {
+      "fuente": "games",
+      "variable": "puntuacion_final",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 15,
+      "valores_normalizados": 1575
+    },
+    {
+      "fuente": "games",
+      "variable": "vidas_finales",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 1575
+    },
+    {
+      "fuente": "games",
+      "variable": "resultado_final",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 0
+    },
+    {
+      "fuente": "games",
+      "variable": "semilla_simulacion",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 1575
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "partida_id",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 142381
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "turno",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 142381
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "mapa_id",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 0
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "pacman_x",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 1273,
+      "valores_normalizados": 142381
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "pacman_y",
+      "tipo_original": "str",
+      "nulos_antes": 1706,
+      "nulos_despues": 1706,
+      "valores_normalizados": 140675
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "direccion",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 142381
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "vidas",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 1697,
+      "valores_normalizados": 142381
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "puntuacion",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 1278,
+      "valores_normalizados": 142381
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "comida_restante",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 1701,
+      "valores_normalizados": 142381
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "pildoras_restantes",
+      "tipo_original": "str",
+      "nulos_antes": 3547,
+      "nulos_despues": 3547,
+      "valores_normalizados": 138834
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "tiempo_poder",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 142381
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "dist_comida",
+      "tipo_original": "str",
+      "nulos_antes": 4977,
+      "nulos_despues": 4977,
+      "valores_normalizados": 137404
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "dist_pildora",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 142381
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "movimientos_validos",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 1703,
+      "valores_normalizados": 142381
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "dist_min_registrada",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 142381
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "fantasmas_cercanos",
+      "tipo_original": "str",
+      "nulos_antes": 2855,
+      "nulos_despues": 2855,
+      "valores_normalizados": 139526
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "poder_activo",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 5692,
+      "valores_normalizados": 142381
+    },
+    {
+      "fuente": "pacman_states",
+      "variable": "pierde_vida",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 142381
+    },
+    {
+      "fuente": "ghost_states",
+      "variable": "partida_id",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 569524
+    },
+    {
+      "fuente": "ghost_states",
+      "variable": "turno",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 569524
+    },
+    {
+      "fuente": "ghost_states",
+      "variable": "fantasma",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 0
+    },
+    {
+      "fuente": "ghost_states",
+      "variable": "ghost_x",
+      "tipo_original": "str",
+      "nulos_antes": 6846,
+      "nulos_despues": 6846,
+      "valores_normalizados": 562678
+    },
+    {
+      "fuente": "ghost_states",
+      "variable": "ghost_y",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 5157,
+      "valores_normalizados": 569524
+    },
+    {
+      "fuente": "ghost_states",
+      "variable": "direccion_fantasma",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 569524
+    },
+    {
+      "fuente": "ghost_states",
+      "variable": "estado_fantasma",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 5693,
+      "valores_normalizados": 19921
+    },
+    {
+      "fuente": "game_events",
+      "variable": "partida_id",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 40393
+    },
+    {
+      "fuente": "game_events",
+      "variable": "turno_evento",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 40393
+    },
+    {
+      "fuente": "game_events",
+      "variable": "evento_id",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 40393
+    },
+    {
+      "fuente": "game_events",
+      "variable": "evento",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 0
+    },
+    {
+      "fuente": "game_events",
+      "variable": "actor",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 40393
+    },
+    {
+      "fuente": "game_events",
+      "variable": "valor",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 407,
+      "valores_normalizados": 40393
+    },
+    {
+      "fuente": "game_metadata",
+      "variable": "partida_id",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 1575
+    },
+    {
+      "fuente": "game_metadata",
+      "variable": "tema_visual",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 47
+    },
+    {
+      "fuente": "game_metadata",
+      "variable": "volumen",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 31,
+      "valores_normalizados": 1575
+    },
+    {
+      "fuente": "game_metadata",
+      "variable": "resolucion",
+      "tipo_original": "str",
+      "nulos_antes": 62,
+      "nulos_despues": 62,
+      "valores_normalizados": 0
+    },
+    {
+      "fuente": "game_metadata",
+      "variable": "control",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 0
+    },
+    {
+      "fuente": "game_metadata",
+      "variable": "codigo_sesion",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 1575
+    },
+    {
+      "fuente": "game_metadata",
+      "variable": "ruido_aleatorio",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 0
+    },
+    {
+      "fuente": "game_metadata",
+      "variable": "idioma",
+      "tipo_original": "str",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "valores_normalizados": 0
+    }
+  ],
+  "variables_integradas": [
+    {
+      "variable": "turno",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "pacman_x",
+      "nulos_antes": 2886,
+      "nulos_despues": 2886,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "pacman_y",
+      "nulos_antes": 2886,
+      "nulos_despues": 2886,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "vidas",
+      "nulos_antes": 1658,
+      "nulos_despues": 1658,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "puntuacion",
+      "nulos_antes": 1244,
+      "nulos_despues": 1244,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "comida_restante",
+      "nulos_antes": 1658,
+      "nulos_despues": 1658,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "pildoras_restantes",
+      "nulos_antes": 3455,
+      "nulos_despues": 3455,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "tiempo_poder",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "dist_comida",
+      "nulos_antes": 4838,
+      "nulos_despues": 4838,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "dist_pildora",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "movimientos_validos",
+      "nulos_antes": 1658,
+      "nulos_despues": 2886,
+      "recalculados_o_invalidados": 4442
+    },
+    {
+      "variable": "dist_min_registrada",
+      "nulos_antes": 0,
+      "nulos_despues": 2886,
+      "recalculados_o_invalidados": 8748
+    },
+    {
+      "variable": "fantasmas_cercanos",
+      "nulos_antes": 2764,
+      "nulos_despues": 13861,
+      "recalculados_o_invalidados": 16103
+    },
+    {
+      "variable": "poder_activo",
+      "nulos_antes": 5529,
+      "nulos_despues": 0,
+      "recalculados_o_invalidados": 5529
+    },
+    {
+      "variable": "prob_mov_fantasma",
+      "nulos_antes": 2845,
+      "nulos_despues": 2845,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "agresividad",
+      "nulos_antes": 3122,
+      "nulos_despues": 3122,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "ghost_x_Blinky",
+      "nulos_antes": 2919,
+      "nulos_despues": 2919,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "ghost_y_Blinky",
+      "nulos_antes": 2919,
+      "nulos_despues": 2919,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "ghost_x_Pinky",
+      "nulos_antes": 2836,
+      "nulos_despues": 2836,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "ghost_y_Pinky",
+      "nulos_antes": 2836,
+      "nulos_despues": 2836,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "ghost_x_Inky",
+      "nulos_antes": 2947,
+      "nulos_despues": 2947,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "ghost_y_Inky",
+      "nulos_antes": 2947,
+      "nulos_despues": 2947,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "ghost_x_Clyde",
+      "nulos_antes": 2848,
+      "nulos_despues": 2848,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "ghost_y_Clyde",
+      "nulos_antes": 2848,
+      "nulos_despues": 2848,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "mapa_id",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "direccion",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "estrategia",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "direccion_fantasma_Blinky",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "estado_fantasma_Blinky",
+      "nulos_antes": 1352,
+      "nulos_despues": 1352,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "direccion_fantasma_Pinky",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "estado_fantasma_Pinky",
+      "nulos_antes": 1397,
+      "nulos_despues": 1397,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "direccion_fantasma_Inky",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "estado_fantasma_Inky",
+      "nulos_antes": 1446,
+      "nulos_despues": 1446,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "direccion_fantasma_Clyde",
+      "nulos_antes": 0,
+      "nulos_despues": 0,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "estado_fantasma_Clyde",
+      "nulos_antes": 1334,
+      "nulos_despues": 1334,
+      "recalculados_o_invalidados": 0
+    },
+    {
+      "variable": "dist_Blinky",
+      "nulos_antes": null,
+      "nulos_despues": 5744,
+      "recalculados_o_invalidados": 138234
+    },
+    {
+      "variable": "dist_Pinky",
+      "nulos_antes": null,
+      "nulos_despues": 5667,
+      "recalculados_o_invalidados": 138234
+    },
+    {
+      "variable": "dist_Inky",
+      "nulos_antes": null,
+      "nulos_despues": 5787,
+      "recalculados_o_invalidados": 138234
+    },
+    {
+      "variable": "dist_Clyde",
+      "nulos_antes": null,
+      "nulos_despues": 5681,
+      "recalculados_o_invalidados": 138234
+    },
+    {
+      "variable": "dist_amenaza",
+      "nulos_antes": null,
+      "nulos_despues": 18706,
+      "recalculados_o_invalidados": 138234
+    },
+    {
+      "variable": "dist_vulnerable",
+      "nulos_antes": null,
+      "nulos_despues": 18706,
+      "recalculados_o_invalidados": 138234
+    },
+    {
+      "variable": "amenazas_cerca",
+      "nulos_antes": null,
+      "nulos_despues": 18706,
+      "recalculados_o_invalidados": 138234
+    },
+    {
+      "variable": "sin_amenazas",
+      "nulos_antes": null,
+      "nulos_despues": 18706,
+      "recalculados_o_invalidados": 138234
+    },
+    {
+      "variable": "proporcion_comida",
+      "nulos_antes": null,
+      "nulos_despues": 1658,
+      "recalculados_o_invalidados": 138234
+    },
+    {
+      "variable": "callejon",
+      "nulos_antes": null,
+      "nulos_despues": 0,
+      "recalculados_o_invalidados": 138234
+    },
+    {
+      "variable": "sin_comida",
+      "nulos_antes": null,
+      "nulos_despues": 0,
+      "recalculados_o_invalidados": 138234
+    },
+    {
+      "variable": "sin_pildoras",
+      "nulos_antes": null,
+      "nulos_despues": 0,
+      "recalculados_o_invalidados": 138234
+    }
+  ]
+}

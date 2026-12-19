@@ -1,0 +1,1532 @@
+{
+  "version": "1.0.0",
+  "fecha": "2026-12-13T19:35:10.559801+00:00",
+  "semilla": 2026,
+  "dataset_sha256": "1a4a270aa902faef",
+  "python": "3.13.11",
+  "sklearn": "1.10.0",
+  "modelo": "logistica",
+  "etapa": "ingenieria",
+  "distancia": "bfs",
+  "umbral": 0.54,
+  "criterio": "Máximo F1 de validación entre variantes de ingeniería, compatibles con el editor; configuración por ROC-AUC de CV agrupada (3 folds). Umbral 0.10–0.90, paso 0.01. Prueba reservada hasta selección.",
+  "particiones": {
+    "entrenamiento": {
+      "estados": 97300,
+      "partidas": 1071,
+      "positivos": 31260
+    },
+    "validacion": {
+      "estados": 21353,
+      "partidas": 229,
+      "positivos": 6653
+    },
+    "prueba": {
+      "estados": 19581,
+      "partidas": 230,
+      "positivos": 6727
+    }
+  },
+  "validacion_f1": 0.7229162400163833,
+  "prueba": {
+    "accuracy": 0.8020019406567591,
+    "precision": 0.6796520423600605,
+    "recall": 0.8013973539467816,
+    "f1": 0.7355208404393205,
+    "roc_auc": 0.8899829288829049,
+    "confusion": [
+      [
+        10313,
+        2541
+      ],
+      [
+        1336,
+        5391
+      ]
+    ],
+    "n": 19581,
+    "positivos": 6727
+  },
+  "base_mayoritaria": {
+    "accuracy": 0.6564526837240182,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "roc_auc": 0.5,
+    "confusion": [
+      [
+        12854,
+        0
+      ],
+      [
+        6727,
+        0
+      ]
+    ],
+    "n": 19581,
+    "positivos": 6727
+  },
+  "comparacion_validacion": [
+    {
+      "etapa": "basico",
+      "modelo": "logistica",
+      "distancia": "registrada",
+      "umbral": 0.37,
+      "segundos_ajuste": 0.9341219000052661,
+      "cv_auc": 0.8927369739269785,
+      "accuracy": 0.81365616072683,
+      "precision": 0.671190781049936,
+      "recall": 0.7879152262137382,
+      "f1": 0.7248841872363964,
+      "roc_auc": 0.8925085455796629,
+      "confusion": [
+        [
+          12132,
+          2568
+        ],
+        [
+          1411,
+          5242
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "C": 0.1,
+        "class_weight": null
+      }
+    },
+    {
+      "etapa": "basico",
+      "modelo": "arbol",
+      "distancia": "registrada",
+      "umbral": 0.31,
+      "segundos_ajuste": 1.335844699991867,
+      "cv_auc": 0.8605023599088502,
+      "accuracy": 0.7725378167002295,
+      "precision": 0.6016066983480426,
+      "recall": 0.7991883360889824,
+      "f1": 0.6864631076108708,
+      "roc_auc": 0.860387968805439,
+      "confusion": [
+        [
+          11179,
+          3521
+        ],
+        [
+          1336,
+          5317
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "max_depth": 6,
+        "min_samples_leaf": 25,
+        "max_leaf_nodes": 40
+      }
+    },
+    {
+      "etapa": "basico",
+      "modelo": "bosque",
+      "distancia": "registrada",
+      "umbral": 0.33999999999999997,
+      "segundos_ajuste": 2.858879099992919,
+      "cv_auc": 0.8811269409022903,
+      "accuracy": 0.791223715637147,
+      "precision": 0.6261929400942854,
+      "recall": 0.8185780850744026,
+      "f1": 0.7095765472312704,
+      "roc_auc": 0.8809072578377511,
+      "confusion": [
+        [
+          11449,
+          3251
+        ],
+        [
+          1207,
+          5446
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "n_estimators": 40,
+        "max_depth": 8,
+        "max_leaf_nodes": 64
+      }
+    },
+    {
+      "etapa": "limpieza",
+      "modelo": "logistica",
+      "distancia": "registrada",
+      "umbral": 0.37,
+      "segundos_ajuste": 1.042559200010146,
+      "cv_auc": 0.8926645664508236,
+      "accuracy": 0.81365616072683,
+      "precision": 0.6711031481955465,
+      "recall": 0.788215842477078,
+      "f1": 0.724960254372019,
+      "roc_auc": 0.892395906506297,
+      "confusion": [
+        [
+          12130,
+          2570
+        ],
+        [
+          1409,
+          5244
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "C": 0.1,
+        "class_weight": null
+      }
+    },
+    {
+      "etapa": "limpieza",
+      "modelo": "arbol",
+      "distancia": "registrada",
+      "umbral": 0.31,
+      "segundos_ajuste": 1.1932721000048332,
+      "cv_auc": 0.8605503051044634,
+      "accuracy": 0.7725378167002295,
+      "precision": 0.6016066983480426,
+      "recall": 0.7991883360889824,
+      "f1": 0.6864631076108708,
+      "roc_auc": 0.8607259473757938,
+      "confusion": [
+        [
+          11179,
+          3521
+        ],
+        [
+          1336,
+          5317
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "max_depth": 6,
+        "min_samples_leaf": 25,
+        "max_leaf_nodes": 40
+      }
+    },
+    {
+      "etapa": "limpieza",
+      "modelo": "bosque",
+      "distancia": "registrada",
+      "umbral": 0.33999999999999997,
+      "segundos_ajuste": 2.324164899997413,
+      "cv_auc": 0.8813004830683093,
+      "accuracy": 0.7906149018873226,
+      "precision": 0.6252583237657865,
+      "recall": 0.8185780850744026,
+      "f1": 0.7089761114365684,
+      "roc_auc": 0.8809151720210103,
+      "confusion": [
+        [
+          11436,
+          3264
+        ],
+        [
+          1207,
+          5446
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "n_estimators": 40,
+        "max_depth": 8,
+        "max_leaf_nodes": 64
+      }
+    },
+    {
+      "etapa": "seleccion",
+      "modelo": "logistica",
+      "distancia": "registrada",
+      "umbral": 0.4,
+      "segundos_ajuste": 1.0876958999870112,
+      "cv_auc": 0.8872983898666021,
+      "accuracy": 0.8154826019763031,
+      "precision": 0.682398816727175,
+      "recall": 0.7628137682248609,
+      "f1": 0.7203690560681334,
+      "roc_auc": 0.8881293335010241,
+      "confusion": [
+        [
+          12338,
+          2362
+        ],
+        [
+          1578,
+          5075
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "C": 0.1,
+        "class_weight": null
+      }
+    },
+    {
+      "etapa": "seleccion",
+      "modelo": "arbol",
+      "distancia": "registrada",
+      "umbral": 0.31,
+      "segundos_ajuste": 1.0801025999971898,
+      "cv_auc": 0.859895700679695,
+      "accuracy": 0.7728656394885964,
+      "precision": 0.6020604551115136,
+      "recall": 0.7993386442206524,
+      "f1": 0.6868138964225752,
+      "roc_auc": 0.8608650437478463,
+      "confusion": [
+        [
+          11185,
+          3515
+        ],
+        [
+          1335,
+          5318
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "max_depth": 6,
+        "min_samples_leaf": 25,
+        "max_leaf_nodes": 40
+      }
+    },
+    {
+      "etapa": "seleccion",
+      "modelo": "bosque",
+      "distancia": "registrada",
+      "umbral": 0.33999999999999997,
+      "segundos_ajuste": 1.9622302000061609,
+      "cv_auc": 0.8801357938482371,
+      "accuracy": 0.789490938041493,
+      "precision": 0.6237101582205916,
+      "recall": 0.817676236284383,
+      "f1": 0.7076422764227642,
+      "roc_auc": 0.8810758994714676,
+      "confusion": [
+        [
+          11418,
+          3282
+        ],
+        [
+          1213,
+          5440
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "n_estimators": 40,
+        "max_depth": 8,
+        "max_leaf_nodes": 64
+      }
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "logistica",
+      "distancia": "bfs",
+      "umbral": 0.54,
+      "segundos_ajuste": 2.8999565999984043,
+      "cv_auc": 0.8927064355482669,
+      "accuracy": 0.8099096145740645,
+      "precision": 0.6622061030515257,
+      "recall": 0.7958815571922441,
+      "f1": 0.7229162400163833,
+      "roc_auc": 0.8924625124362086,
+      "confusion": [
+        [
+          11999,
+          2701
+        ],
+        [
+          1358,
+          5295
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "C": 10.0,
+        "class_weight": "balanced"
+      }
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "arbol",
+      "distancia": "bfs",
+      "umbral": 0.36,
+      "segundos_ajuste": 1.9890395000111312,
+      "cv_auc": 0.8756551264114639,
+      "accuracy": 0.7945019435208167,
+      "precision": 0.6390423572744015,
+      "recall": 0.782353825341951,
+      "f1": 0.7034734423570753,
+      "roc_auc": 0.8731699627092682,
+      "confusion": [
+        [
+          11760,
+          2940
+        ],
+        [
+          1448,
+          5205
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "max_depth": 14,
+        "min_samples_leaf": 100,
+        "max_leaf_nodes": 150
+      }
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "bosque",
+      "distancia": "bfs",
+      "umbral": 0.36,
+      "segundos_ajuste": 5.74926840000262,
+      "cv_auc": 0.8927607678452395,
+      "accuracy": 0.8035873179412729,
+      "precision": 0.6468059701492538,
+      "recall": 0.8142191492559747,
+      "f1": 0.7209209475645462,
+      "roc_auc": 0.8912344592128149,
+      "confusion": [
+        [
+          11742,
+          2958
+        ],
+        [
+          1236,
+          5417
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "n_estimators": 90,
+        "max_depth": 16,
+        "max_leaf_nodes": 192
+      }
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "logistica",
+      "distancia": "manhattan",
+      "umbral": 0.54,
+      "segundos_ajuste": 3.353013700005249,
+      "cv_auc": null,
+      "accuracy": 0.800871071980518,
+      "precision": 0.6506840717961592,
+      "recall": 0.7791973545768827,
+      "f1": 0.7091655266757866,
+      "roc_auc": 0.8817820358265056,
+      "confusion": [
+        [
+          11917,
+          2783
+        ],
+        [
+          1469,
+          5184
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "C": 10.0,
+        "class_weight": "balanced"
+      }
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "arbol",
+      "distancia": "manhattan",
+      "umbral": 0.36,
+      "segundos_ajuste": 1.969940900002257,
+      "cv_auc": null,
+      "accuracy": 0.7911768838102374,
+      "precision": 0.6323600386100386,
+      "recall": 0.7877649180820683,
+      "f1": 0.701559467237802,
+      "roc_auc": 0.8695461001174858,
+      "confusion": [
+        [
+          11653,
+          3047
+        ],
+        [
+          1412,
+          5241
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "max_depth": 14,
+        "min_samples_leaf": 100,
+        "max_leaf_nodes": 150
+      }
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "bosque",
+      "distancia": "manhattan",
+      "umbral": 0.37,
+      "segundos_ajuste": 5.968066299989005,
+      "cv_auc": null,
+      "accuracy": 0.8052732637100173,
+      "precision": 0.6547574742587768,
+      "recall": 0.7933263189538554,
+      "f1": 0.7174119885823026,
+      "roc_auc": 0.8871622131492007,
+      "confusion": [
+        [
+          11917,
+          2783
+        ],
+        [
+          1375,
+          5278
+        ]
+      ],
+      "n": 21353,
+      "positivos": 6653,
+      "parametros": {
+        "n_estimators": 90,
+        "max_depth": 16,
+        "max_leaf_nodes": 192
+      }
+    }
+  ],
+  "configuraciones": [
+    {
+      "etapa": "basico",
+      "modelo": "logistica",
+      "configuracion": 1,
+      "parametros": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "cv_auc": 0.8927369739269785,
+      "cv_std": 0.0023977128155845562,
+      "folds": [
+        0.8919363851788062,
+        0.8902837032744264,
+        0.8959908333277028
+      ],
+      "segundos_cv": 2.61
+    },
+    {
+      "etapa": "basico",
+      "modelo": "arbol",
+      "configuracion": 1,
+      "parametros": {
+        "max_depth": 6,
+        "min_samples_leaf": 25,
+        "max_leaf_nodes": 40
+      },
+      "cv_auc": 0.8605023599088502,
+      "cv_std": 0.003970884173551142,
+      "folds": [
+        0.8549503975393565,
+        0.8625478158952404,
+        0.8640088662919534
+      ],
+      "segundos_cv": 2.969
+    },
+    {
+      "etapa": "basico",
+      "modelo": "bosque",
+      "configuracion": 1,
+      "parametros": {
+        "n_estimators": 40,
+        "max_depth": 8,
+        "max_leaf_nodes": 64
+      },
+      "cv_auc": 0.8811269409022903,
+      "cv_std": 0.00448080837495665,
+      "folds": [
+        0.8749987808642572,
+        0.8827943439898674,
+        0.8855876978527458
+      ],
+      "segundos_cv": 6.502
+    },
+    {
+      "etapa": "limpieza",
+      "modelo": "logistica",
+      "configuracion": 1,
+      "parametros": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "cv_auc": 0.8926645664508236,
+      "cv_std": 0.002404109265337529,
+      "folds": [
+        0.8918592843760783,
+        0.8902065689887362,
+        0.8959278459876563
+      ],
+      "segundos_cv": 2.694
+    },
+    {
+      "etapa": "limpieza",
+      "modelo": "arbol",
+      "configuracion": 1,
+      "parametros": {
+        "max_depth": 6,
+        "min_samples_leaf": 25,
+        "max_leaf_nodes": 40
+      },
+      "cv_auc": 0.8605503051044634,
+      "cv_std": 0.003913162936591469,
+      "folds": [
+        0.8550820162621683,
+        0.8625478158952404,
+        0.8640210831559815
+      ],
+      "segundos_cv": 2.754
+    },
+    {
+      "etapa": "limpieza",
+      "modelo": "bosque",
+      "configuracion": 1,
+      "parametros": {
+        "n_estimators": 40,
+        "max_depth": 8,
+        "max_leaf_nodes": 64
+      },
+      "cv_auc": 0.8813004830683093,
+      "cv_std": 0.004086561818086242,
+      "folds": [
+        0.8756046248697746,
+        0.8833011337150003,
+        0.8849956906201528
+      ],
+      "segundos_cv": 4.779
+    },
+    {
+      "etapa": "seleccion",
+      "modelo": "logistica",
+      "configuracion": 1,
+      "parametros": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "cv_auc": 0.8872983898666021,
+      "cv_std": 0.003538530044236092,
+      "folds": [
+        0.8841741228456695,
+        0.8854751121764347,
+        0.8922459345777023
+      ],
+      "segundos_cv": 2.836
+    },
+    {
+      "etapa": "seleccion",
+      "modelo": "arbol",
+      "configuracion": 1,
+      "parametros": {
+        "max_depth": 6,
+        "min_samples_leaf": 25,
+        "max_leaf_nodes": 40
+      },
+      "cv_auc": 0.859895700679695,
+      "cv_std": 0.003984394096424291,
+      "folds": [
+        0.8542811040008684,
+        0.8631157005747309,
+        0.8622902974634857
+      ],
+      "segundos_cv": 2.605
+    },
+    {
+      "etapa": "seleccion",
+      "modelo": "bosque",
+      "configuracion": 1,
+      "parametros": {
+        "n_estimators": 40,
+        "max_depth": 8,
+        "max_leaf_nodes": 64
+      },
+      "cv_auc": 0.8801357938482371,
+      "cv_std": 0.005450160546516832,
+      "folds": [
+        0.8724385827303598,
+        0.8836364328436508,
+        0.884332365970701
+      ],
+      "segundos_cv": 4.265
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "logistica",
+      "configuracion": 1,
+      "parametros": {
+        "C": 0.1,
+        "class_weight": null
+      },
+      "cv_auc": 0.8923664635062561,
+      "cv_std": 0.002061301165064391,
+      "folds": [
+        0.8920627395013413,
+        0.8900074974508266,
+        0.8950291535666006
+      ],
+      "segundos_cv": 3.434
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "logistica",
+      "configuracion": 2,
+      "parametros": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "cv_auc": 0.8925557081946992,
+      "cv_std": 0.0022491877121653308,
+      "folds": [
+        0.892175627766877,
+        0.8900108037660036,
+        0.895480693051217
+      ],
+      "segundos_cv": 5.451
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "logistica",
+      "configuracion": 3,
+      "parametros": {
+        "C": 10.0,
+        "class_weight": "balanced"
+      },
+      "cv_auc": 0.8927064355482669,
+      "cv_std": 0.0023378435672927484,
+      "folds": [
+        0.8923650677337873,
+        0.890029160567263,
+        0.8957250783437504
+      ],
+      "segundos_cv": 6.231
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "arbol",
+      "configuracion": 1,
+      "parametros": {
+        "max_depth": 6,
+        "min_samples_leaf": 25,
+        "max_leaf_nodes": 40
+      },
+      "cv_auc": 0.8624537048035851,
+      "cv_std": 0.003343757591210827,
+      "folds": [
+        0.8577273948329929,
+        0.8646843162504493,
+        0.8649494033273133
+      ],
+      "segundos_cv": 4.182
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "arbol",
+      "configuracion": 2,
+      "parametros": {
+        "max_depth": 10,
+        "min_samples_leaf": 50,
+        "max_leaf_nodes": 100
+      },
+      "cv_auc": 0.8726339008081702,
+      "cv_std": 0.003770461806034284,
+      "folds": [
+        0.8673248149003308,
+        0.8757183024173842,
+        0.8748585851067952
+      ],
+      "segundos_cv": 3.899
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "arbol",
+      "configuracion": 3,
+      "parametros": {
+        "max_depth": 14,
+        "min_samples_leaf": 100,
+        "max_leaf_nodes": 150
+      },
+      "cv_auc": 0.8756551264114639,
+      "cv_std": 0.002379233008765607,
+      "folds": [
+        0.8723667528648296,
+        0.8779166252034123,
+        0.8766820011661497
+      ],
+      "segundos_cv": 5.443
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "bosque",
+      "configuracion": 1,
+      "parametros": {
+        "n_estimators": 40,
+        "max_depth": 8,
+        "max_leaf_nodes": 64
+      },
+      "cv_auc": 0.8806487603153,
+      "cv_std": 0.004559390776265166,
+      "folds": [
+        0.8744942613112503,
+        0.8820605750744122,
+        0.8853914445602377
+      ],
+      "segundos_cv": 6.922
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "bosque",
+      "configuracion": 2,
+      "parametros": {
+        "n_estimators": 65,
+        "max_depth": 12,
+        "max_leaf_nodes": 128
+      },
+      "cv_auc": 0.8893618631062359,
+      "cv_std": 0.0036213849742967015,
+      "folds": [
+        0.8843792993600956,
+        0.8908273830260103,
+        0.8928789069326019
+      ],
+      "segundos_cv": 8.181
+    },
+    {
+      "etapa": "ingenieria",
+      "modelo": "bosque",
+      "configuracion": 3,
+      "parametros": {
+        "n_estimators": 90,
+        "max_depth": 16,
+        "max_leaf_nodes": 192
+      },
+      "cv_auc": 0.8927607678452395,
+      "cv_std": 0.0032221561686083464,
+      "folds": [
+        0.8882690418304278,
+        0.8943420004152975,
+        0.8956712612899931
+      ],
+      "segundos_cv": 12.122
+    }
+  ],
+  "errores_grupos": {
+    "mapa_id": [
+      {
+        "grupo": "M01",
+        "accuracy": 0.803122289679098,
+        "precision": 0.6863033873343152,
+        "recall": 0.785172704296546,
+        "f1": 0.7324165029469548,
+        "roc_auc": 0.8871837808654792,
+        "confusion": [
+          [
+            1846,
+            426
+          ],
+          [
+            255,
+            932
+          ]
+        ],
+        "n": 3459,
+        "positivos": 1187
+      },
+      {
+        "grupo": "M02",
+        "accuracy": 0.8532232879768012,
+        "precision": 0.7219892150988616,
+        "recall": 0.8613295210864903,
+        "f1": 0.7855280312907431,
+        "roc_auc": 0.934383833551666,
+        "confusion": [
+          [
+            2620,
+            464
+          ],
+          [
+            194,
+            1205
+          ]
+        ],
+        "n": 4483,
+        "positivos": 1399
+      },
+      {
+        "grupo": "M03",
+        "accuracy": 0.7781745146172729,
+        "precision": 0.6156777354382145,
+        "recall": 0.7970401691331924,
+        "f1": 0.6947174447174447,
+        "roc_auc": 0.8693742522977101,
+        "confusion": [
+          [
+            2356,
+            706
+          ],
+          [
+            288,
+            1131
+          ]
+        ],
+        "n": 4481,
+        "positivos": 1419
+      },
+      {
+        "grupo": "M04",
+        "accuracy": 0.8065187239944521,
+        "precision": 0.757640369580668,
+        "recall": 0.8308651597817615,
+        "f1": 0.7925650557620818,
+        "roc_auc": 0.8932983720716252,
+        "confusion": [
+          [
+            1260,
+            341
+          ],
+          [
+            217,
+            1066
+          ]
+        ],
+        "n": 2884,
+        "positivos": 1283
+      },
+      {
+        "grupo": "M05",
+        "accuracy": 0.7693027608797379,
+        "precision": 0.6363636363636364,
+        "recall": 0.73453787352328,
+        "f1": 0.6819354838709677,
+        "roc_auc": 0.8540063707772766,
+        "confusion": [
+          [
+            2231,
+            604
+          ],
+          [
+            382,
+            1057
+          ]
+        ],
+        "n": 4274,
+        "positivos": 1439
+      }
+    ],
+    "estrategia": [
+      {
+        "grupo": "aleatorio",
+        "accuracy": 0.7936718957724009,
+        "precision": 0.723404255319149,
+        "recall": 0.8100450740502254,
+        "f1": 0.764277035236938,
+        "roc_auc": 0.8899841470925838,
+        "confusion": [
+          [
+            1727,
+            481
+          ],
+          [
+            295,
+            1258
+          ]
+        ],
+        "n": 3761,
+        "positivos": 1553
+      },
+      {
+        "grupo": "evasivo",
+        "accuracy": 0.8398126463700234,
+        "precision": 0.7182438192668372,
+        "recall": 0.8219512195121951,
+        "f1": 0.7666060054595086,
+        "roc_auc": 0.9237917728431017,
+        "confusion": [
+          [
+            3694,
+            661
+          ],
+          [
+            365,
+            1685
+          ]
+        ],
+        "n": 6405,
+        "positivos": 2050
+      },
+      {
+        "grupo": "hibrido",
+        "accuracy": 0.8225621414913958,
+        "precision": 0.6676436107854631,
+        "recall": 0.7593333333333333,
+        "f1": 0.7105427323767936,
+        "roc_auc": 0.894750670241287,
+        "confusion": [
+          [
+            3163,
+            567
+          ],
+          [
+            361,
+            1139
+          ]
+        ],
+        "n": 5230,
+        "positivos": 1500
+      },
+      {
+        "grupo": "recolector",
+        "accuracy": 0.725925925925926,
+        "precision": 0.6113965436711817,
+        "recall": 0.8060344827586207,
+        "f1": 0.69535192563081,
+        "roc_auc": 0.8242115293248674,
+        "confusion": [
+          [
+            1729,
+            832
+          ],
+          [
+            315,
+            1309
+          ]
+        ],
+        "n": 4185,
+        "positivos": 1624
+      }
+    ]
+  },
+  "importancias": [
+    {
+      "variable": "sin_amenazas",
+      "importancia": 10.8673557928855
+    },
+    {
+      "variable": "dist_vulnerable",
+      "importancia": 7.077667909074519
+    },
+    {
+      "variable": "proporcion_comida",
+      "importancia": 4.264594288790023
+    },
+    {
+      "variable": "comida_restante",
+      "importancia": 4.0528294294837055
+    },
+    {
+      "variable": "dist_amenaza",
+      "importancia": 3.761770945897402
+    },
+    {
+      "variable": "dist_min_registrada",
+      "importancia": 1.3902053138678356
+    },
+    {
+      "variable": "tiempo_poder",
+      "importancia": 1.2146092550225278
+    },
+    {
+      "variable": "estrategia_recolector",
+      "importancia": 0.9703043010774635
+    },
+    {
+      "variable": "estado_fantasma_Pinky_normal",
+      "importancia": 0.7443356674029873
+    },
+    {
+      "variable": "estrategia_evasivo",
+      "importancia": 0.732990594536496
+    },
+    {
+      "variable": "estado_fantasma_Inky_vulnerable",
+      "importancia": 0.6589416671874531
+    },
+    {
+      "variable": "estrategia_hibrido",
+      "importancia": 0.6536569640627962
+    },
+    {
+      "variable": "estado_fantasma_Pinky_vulnerable",
+      "importancia": 0.6504552062065259
+    },
+    {
+      "variable": "estado_fantasma_Inky_normal",
+      "importancia": 0.5650612059904292
+    },
+    {
+      "variable": "prob_mov_fantasma",
+      "importancia": 0.5054089577544657
+    },
+    {
+      "variable": "dist_Inky",
+      "importancia": 0.390079082872601
+    },
+    {
+      "variable": "agresividad",
+      "importancia": 0.3672842340096377
+    },
+    {
+      "variable": "pacman_y",
+      "importancia": 0.3476107362578435
+    },
+    {
+      "variable": "dist_pildora",
+      "importancia": 0.3365588552667144
+    },
+    {
+      "variable": "estrategia_aleatorio",
+      "importancia": 0.32246279632491437
+    },
+    {
+      "variable": "dist_Blinky",
+      "importancia": 0.3200623469170275
+    },
+    {
+      "variable": "mapa_id_M02",
+      "importancia": 0.30268047356057853
+    },
+    {
+      "variable": "ghost_y_Inky",
+      "importancia": 0.3005944682235251
+    },
+    {
+      "variable": "mapa_id_M05",
+      "importancia": 0.23784175022598406
+    },
+    {
+      "variable": "dist_Pinky",
+      "importancia": 0.23211610783932404
+    },
+    {
+      "variable": "dist_comida",
+      "importancia": 0.2191152108502794
+    },
+    {
+      "variable": "mapa_id_M03",
+      "importancia": 0.2018342250950161
+    },
+    {
+      "variable": "estado_fantasma_Blinky_normal",
+      "importancia": 0.19607923357325946
+    },
+    {
+      "variable": "ghost_x_Pinky",
+      "importancia": 0.14329850226102772
+    },
+    {
+      "variable": "callejon",
+      "importancia": 0.1352238172989346
+    },
+    {
+      "variable": "turno",
+      "importancia": 0.13115156513079748
+    },
+    {
+      "variable": "direccion_fantasma_Blinky_n",
+      "importancia": 0.12776540922011848
+    },
+    {
+      "variable": "movimientos_validos",
+      "importancia": 0.12475601775606238
+    },
+    {
+      "variable": "puntuacion",
+      "importancia": 0.11464603757378498
+    },
+    {
+      "variable": "direccion_fantasma_Inky_o",
+      "importancia": 0.10711391545638597
+    },
+    {
+      "variable": "pildoras_restantes",
+      "importancia": 0.10411161962024194
+    },
+    {
+      "variable": "estado_fantasma_Blinky_vulnerable",
+      "importancia": 0.10219877237637259
+    },
+    {
+      "variable": "ghost_y_Pinky",
+      "importancia": 0.09132285851879453
+    },
+    {
+      "variable": "ghost_x_Blinky",
+      "importancia": 0.08663791838245775
+    },
+    {
+      "variable": "mapa_id_M04",
+      "importancia": 0.08582909409301842
+    },
+    {
+      "variable": "sin_pildoras",
+      "importancia": 0.08281734147075998
+    },
+    {
+      "variable": "direccion_fantasma_Pinky_e",
+      "importancia": 0.07953699898826688
+    },
+    {
+      "variable": "dist_Clyde",
+      "importancia": 0.07856566948928329
+    },
+    {
+      "variable": "poder_activo",
+      "importancia": 0.07115984840886345
+    },
+    {
+      "variable": "estado_fantasma_Clyde_normal",
+      "importancia": 0.06212260907654536
+    },
+    {
+      "variable": "ghost_y_Blinky",
+      "importancia": 0.058354695162047075
+    },
+    {
+      "variable": "amenazas_cerca",
+      "importancia": 0.056319365724856185
+    },
+    {
+      "variable": "direccion_fantasma_Clyde_o",
+      "importancia": 0.05597978967390692
+    },
+    {
+      "variable": "direccion_fantasma_Clyde_n",
+      "importancia": 0.04688535970757277
+    },
+    {
+      "variable": "ghost_y_Clyde",
+      "importancia": 0.04534323995464086
+    },
+    {
+      "variable": "mapa_id_M01",
+      "importancia": 0.042714053529865265
+    },
+    {
+      "variable": "direccion_o",
+      "importancia": 0.041229427461194026
+    },
+    {
+      "variable": "ghost_x_Inky",
+      "importancia": 0.040079563214007005
+    },
+    {
+      "variable": "direccion_n",
+      "importancia": 0.03842351505011469
+    },
+    {
+      "variable": "estado_fantasma_Clyde_vulnerable",
+      "importancia": 0.031757852120259916
+    },
+    {
+      "variable": "direccion_fantasma_Blinky_s",
+      "importancia": 0.03133444783752173
+    },
+    {
+      "variable": "ghost_x_Clyde",
+      "importancia": 0.030602753329751438
+    },
+    {
+      "variable": "direccion_fantasma_Clyde_e",
+      "importancia": 0.02557487532369297
+    },
+    {
+      "variable": "direccion_fantasma_Inky_s",
+      "importancia": 0.023446605045070373
+    },
+    {
+      "variable": "direccion_s",
+      "importancia": 0.023117793303364182
+    },
+    {
+      "variable": "direccion_fantasma_Inky_e",
+      "importancia": 0.022628525507779128
+    },
+    {
+      "variable": "direccion_fantasma_Pinky_n",
+      "importancia": 0.0221613780322392
+    },
+    {
+      "variable": "fantasmas_cercanos",
+      "importancia": 0.021032635503017597
+    },
+    {
+      "variable": "direccion_fantasma_Pinky_o",
+      "importancia": 0.01722860580786033
+    },
+    {
+      "variable": "direccion_fantasma_Clyde_s",
+      "importancia": 0.016590187139272072
+    },
+    {
+      "variable": "direccion_fantasma_Inky_n",
+      "importancia": 0.012415374722252823
+    },
+    {
+      "variable": "vidas",
+      "importancia": 0.01014152155569118
+    },
+    {
+      "variable": "direccion_fantasma_Pinky_s",
+      "importancia": 0.00941068998456556
+    },
+    {
+      "variable": "direccion_e",
+      "importancia": 0.008890274617692335
+    },
+    {
+      "variable": "direccion_fantasma_Blinky_o",
+      "importancia": 0.008636627532873916
+    },
+    {
+      "variable": "direccion_fantasma_Blinky_e",
+      "importancia": 0.006086127347303363
+    },
+    {
+      "variable": "pacman_x",
+      "importancia": 0.004028645183891963
+    },
+    {
+      "variable": "sin_comida",
+      "importancia": 0.0
+    }
+  ],
+  "columnas": [
+    "turno",
+    "pacman_x",
+    "pacman_y",
+    "vidas",
+    "puntuacion",
+    "comida_restante",
+    "pildoras_restantes",
+    "tiempo_poder",
+    "dist_comida",
+    "dist_pildora",
+    "movimientos_validos",
+    "dist_min_registrada",
+    "fantasmas_cercanos",
+    "poder_activo",
+    "prob_mov_fantasma",
+    "agresividad",
+    "ghost_x_Blinky",
+    "ghost_y_Blinky",
+    "ghost_x_Pinky",
+    "ghost_y_Pinky",
+    "ghost_x_Inky",
+    "ghost_y_Inky",
+    "ghost_x_Clyde",
+    "ghost_y_Clyde",
+    "mapa_id",
+    "direccion",
+    "estrategia",
+    "direccion_fantasma_Blinky",
+    "estado_fantasma_Blinky",
+    "direccion_fantasma_Pinky",
+    "estado_fantasma_Pinky",
+    "direccion_fantasma_Inky",
+    "estado_fantasma_Inky",
+    "direccion_fantasma_Clyde",
+    "estado_fantasma_Clyde",
+    "dist_Blinky",
+    "dist_Pinky",
+    "dist_Inky",
+    "dist_Clyde",
+    "dist_amenaza",
+    "dist_vulnerable",
+    "amenazas_cerca",
+    "sin_amenazas",
+    "proporcion_comida",
+    "callejon",
+    "sin_comida",
+    "sin_pildoras"
+  ],
+  "roc": {
+    "fpr": [
+      0.0,
+      0.0026450910222498834,
+      0.005290182044499767,
+      0.00793527306674965,
+      0.010580364088999534,
+      0.01369223587988175,
+      0.016492920491675743,
+      0.01960479228255796,
+      0.022872257662984286,
+      0.026373113427726778,
+      0.02971837560292516,
+      0.033063637778123545,
+      0.0367978839271822,
+      0.04022094289715264,
+      0.043177221098490745,
+      0.0462112960946009,
+      0.05017893262797573,
+      0.053601991597946166,
+      0.057180644157460714,
+      0.06107048389606348,
+      0.06519371401898241,
+      0.06861677298895286,
+      0.07235101913801151,
+      0.07600746849229811,
+      0.08028629220476116,
+      0.08409833514859187,
+      0.08853275245059904,
+      0.09327835693169441,
+      0.09771277423370157,
+      0.10284736268865723,
+      0.1074373735802085,
+      0.11210518126653182,
+      0.11630620818422281,
+      0.12151859343395052,
+      0.12603080753072973,
+      0.13015403765364866,
+      0.13513303251906023,
+      0.14011202738447176,
+      0.1450910222498833,
+      0.15201493698459623,
+      0.15769410300295628,
+      0.1626730978683678,
+      0.1698304029873969,
+      0.17776567605414656,
+      0.18507857476271977,
+      0.1928582542399253,
+      0.19908199782168975,
+      0.20592811576163061,
+      0.21184067216430683,
+      0.21837560292515948,
+      0.22545511124941653,
+      0.23237902598412946,
+      0.24210362533063637,
+      0.24949432083398165,
+      0.2575851874902754,
+      0.2634977438929516,
+      0.2733001400342306,
+      0.28504745604481097,
+      0.29360510346973706,
+      0.30340749961101604,
+      0.3140656604947876,
+      0.323012291893574,
+      0.3330480784191691,
+      0.34876303096312433,
+      0.3606659405632488,
+      0.372179866189513,
+      0.38128209117784345,
+      0.3935739847518282,
+      0.41364555780301854,
+      0.42912711996265757,
+      0.44849852186089934,
+      0.47704994554224367,
+      0.5010113583320367,
+      0.5271510813754473,
+      0.5669830402987397,
+      0.6073595767854364,
+      0.6647736113272134,
+      0.7158861054924537,
+      0.8156215963902287,
+      1.0
+    ],
+    "tpr": [
+      0.0,
+      0.0972201575739557,
+      0.15237104206927307,
+      0.20142708488181954,
+      0.2472127248401962,
+      0.28586294038947524,
+      0.3130667459491601,
+      0.3350676378772112,
+      0.3584064218819682,
+      0.3763936375799019,
+      0.39497547197859373,
+      0.41266537832614836,
+      0.4275308458451018,
+      0.44090976661215997,
+      0.4597889103612309,
+      0.4749516872305634,
+      0.4889252266983797,
+      0.5057232049947971,
+      0.5199940538129925,
+      0.5366433774342203,
+      0.5492790248253308,
+      0.5619146722164412,
+      0.5752935929834994,
+      0.5865913482979039,
+      0.5966998662107923,
+      0.6074030028244388,
+      0.6175115207373272,
+      0.6279173480005946,
+      0.6384718299390516,
+      0.6514047866805411,
+      0.6649323621227887,
+      0.6751895347108666,
+      0.6836628511966701,
+      0.6909469302809573,
+      0.6995689014419504,
+      0.7084881819533224,
+      0.7191913185669689,
+      0.7287052177790991,
+      0.7376244982904713,
+      0.7455031960755166,
+      0.7538278578861305,
+      0.7621525196967445,
+      0.771220454883306,
+      0.7798424260442991,
+      0.7880184331797235,
+      0.7948565482384421,
+      0.8040731381001932,
+      0.813438382637134,
+      0.8214657350973689,
+      0.8288984688568456,
+      0.8354392745651851,
+      0.8440612457261781,
+      0.8517912888360339,
+      0.8580347851939943,
+      0.8645755909023338,
+      0.8705217779099153,
+      0.8775085476438234,
+      0.8841980080273525,
+      0.8904415043853129,
+      0.8968336554184629,
+      0.9036717704771815,
+      0.9100639215103316,
+      0.916307417868292,
+      0.922699568901442,
+      0.9277538278578862,
+      0.933551360190278,
+      0.9392002378474803,
+      0.9447004608294931,
+      0.950497993161885,
+      0.9552549427679501,
+      0.9609038204251523,
+      0.9668500074327337,
+      0.9720529210643675,
+      0.9771071800208116,
+      0.9821614389772558,
+      0.9872156979337,
+      0.9913780288390069,
+      0.9953917050691244,
+      0.9986621079232942,
+      1.0
+    ]
+  },
+  "segundos_totales": 169.99608810000063
+}
