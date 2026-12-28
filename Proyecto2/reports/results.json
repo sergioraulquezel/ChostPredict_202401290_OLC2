@@ -1,0 +1,153 @@
+{
+  "experiments": [
+    {
+      "configuration": 1,
+      "alpha": 0.1,
+      "gamma": 0.95,
+      "epsilon": 1.0,
+      "minimum": 0.05,
+      "decay": 0.995,
+      "episodes": 2000,
+      "agent_seed": 42,
+      "agent": "qlearning",
+      "reward": 466.34,
+      "growth": 169.94,
+      "health": 99.73,
+      "water": 368.95,
+      "survival": 100.0,
+      "optimal_days": 80.06
+    },
+    {
+      "configuration": 2,
+      "alpha": 0.2,
+      "gamma": 0.95,
+      "epsilon": 1.0,
+      "minimum": 0.05,
+      "decay": 0.997,
+      "episodes": 2000,
+      "agent_seed": 42,
+      "agent": "qlearning",
+      "reward": 432.545,
+      "growth": 160.97,
+      "health": 99.94,
+      "water": 369.2,
+      "survival": 100.0,
+      "optimal_days": 72.65
+    },
+    {
+      "configuration": 3,
+      "alpha": 0.1,
+      "gamma": 0.99,
+      "epsilon": 1.0,
+      "minimum": 0.05,
+      "decay": 0.998,
+      "episodes": 2000,
+      "agent_seed": 42,
+      "agent": "qlearning",
+      "reward": 357.902,
+      "growth": 142.964,
+      "health": 97.06,
+      "water": 390.9,
+      "survival": 100.0,
+      "optimal_days": 56.69
+    },
+    {
+      "configuration": 1,
+      "alpha": 0.1,
+      "gamma": 0.95,
+      "epsilon": 1.0,
+      "minimum": 0.05,
+      "decay": 0.995,
+      "episodes": 2000,
+      "agent_seed": 42,
+      "agent": "sarsa",
+      "reward": 463.85699999999997,
+      "growth": 168.834,
+      "health": 99.94,
+      "water": 368.4,
+      "survival": 100.0,
+      "optimal_days": 78.93
+    },
+    {
+      "configuration": 2,
+      "alpha": 0.2,
+      "gamma": 0.95,
+      "epsilon": 1.0,
+      "minimum": 0.05,
+      "decay": 0.997,
+      "episodes": 2000,
+      "agent_seed": 42,
+      "agent": "sarsa",
+      "reward": 446.515,
+      "growth": 165.07,
+      "health": 99.17,
+      "water": 383.2,
+      "survival": 100.0,
+      "optimal_days": 75.47
+    },
+    {
+      "configuration": 3,
+      "alpha": 0.1,
+      "gamma": 0.99,
+      "epsilon": 1.0,
+      "minimum": 0.05,
+      "decay": 0.998,
+      "episodes": 2000,
+      "agent_seed": 42,
+      "agent": "sarsa",
+      "reward": 447.349,
+      "growth": 166.178,
+      "health": 99.36,
+      "water": 388.2,
+      "survival": 100.0,
+      "optimal_days": 76.73
+    }
+  ],
+  "final": [
+    {
+      "agent": "qlearning",
+      "reward": 465.51300000000003,
+      "growth": 169.766,
+      "health": 99.88,
+      "water": 370.45,
+      "survival": 100.0,
+      "optimal_days": 79.91
+    },
+    {
+      "agent": "sarsa",
+      "reward": 461.14099999999996,
+      "growth": 168.262,
+      "health": 99.78,
+      "water": 370.7,
+      "survival": 100.0,
+      "optimal_days": 78.39
+    },
+    {
+      "agent": "random",
+      "reward": -185.47,
+      "growth": 22.826,
+      "health": 0.0,
+      "water": 249.45,
+      "survival": 0.0,
+      "optimal_days": 7.6
+    },
+    {
+      "agent": "fixed",
+      "reward": -18.469999999999995,
+      "growth": 72.64800000000004,
+      "health": 19.28,
+      "water": 319.95,
+      "survival": 28.000000000000004,
+      "optimal_days": 27.16
+    },
+    {
+      "agent": "threshold",
+      "reward": 378.3,
+      "growth": 143.32,
+      "health": 100.0,
+      "water": 361.9,
+      "survival": 100.0,
+      "optimal_days": 53.32
+    }
+  ]
+}
